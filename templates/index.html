@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conscious Soul Space</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #0b1020, #16122b, #24183b);
+            color: white;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.35);
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: #ffd86b;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px 30px 20px;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 850px;
+            margin: 0 auto 25px auto;
+            line-height: 1.7;
+            color: #e5dfff;
+        }
+
+        .hero img {
+            width: 340px;
+            max-width: 90%;
+            border-radius: 16px;
+            box-shadow: 0 0 25px rgba(255, 216, 107, 0.25);
+            margin-top: 15px;
+        }
+
+        .section {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            line-height: 1.8;
+        }
+
+        .section h2 {
+            color: #ffd86b;
+            margin-top: 0;
+        }
+
+        .cards {
+            max-width: 1000px;
+            margin: 20px auto 60px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 22px;
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #ffd86b;
+            margin-top: 0;
+        }
+
+        .card p {
+            line-height: 1.7;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 12px;
+            color: #0b1020;
+            background: #ffd86b;
+            padding: 10px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .card a:hover {
+            background: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: rgba(0, 0, 0, 0.3);
+            color: #d9d2ff;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/beginners">Beginner Guide</a>
+        <a href="/dolores">Dolores Cannon</a>
+        <a href="/astral">Astral Planes</a>
+    </nav>
+
+    <div class="hero">
+        <h1>Conscious Soul Space</h1>
+        <p>
+            A space for consciousness, spirituality, awakening, self-discovery,
+            energy, and inner growth.
+        </p>
+        <img src="{{ url_for('static', filename='images/your_image.jpg') }}" alt="Conscious Soul Space image">
+    </div>
+
+    <div class="section">
+        <h2>Welcome</h2>
+        <p>
+            Conscious Soul Space is a beginner-friendly spiritual website built to explore
+            deeper questions about life, awareness, purpose, energy, and the inner journey.
+            This space introduces spiritual concepts in a simple way and gives visitors a place
+            to start learning without feeling overwhelmed.
+        </p>
+        <p>
+            Here you can explore a beginner guide to spirituality, a section inspired by
+            Dolores Cannon’s ideas, and an introduction to the astral planes.
+        </p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Beginner Guide</h3>
+            <p>Start with the basics of spirituality, self-awareness, stillness, and inner growth.</p>
+            <a href="/beginners">Open Page</a>
+        </div>
+
+        <div class="card">
+            <h3>Dolores Cannon</h3>
+            <p>Explore ideas connected to consciousness, soul purpose, and expanded awareness.</p>
+            <a href="/dolores">Open Page</a>
+        </div>
+
+        <div class="card">
+            <h3>Astral Planes</h3>
+            <p>Learn a simple introduction to the astral planes and non-physical levels of awareness.</p>
+            <a href="/astral">Open Page</a>
+        </div>
+    </div>
+
+    <footer>
+        Conscious Soul Space
+    </footer>
+
+</body>
+</html>
